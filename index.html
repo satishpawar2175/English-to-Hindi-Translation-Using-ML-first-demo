@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English to Hindi Translator</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6f7fb;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #4a90e2;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        label {
+            font-size: 16px;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        select, textarea, button {
+            width: 100%;
+            padding: 12px;
+            font-size: 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #4a90e2;
+            color: white;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        button:hover {
+            background: #357abd;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    English to Hindi Translation Using ML
+</header>
+
+<div class="container">
+    <form>
+
+        <label for="sourceLang">Translate From</label>
+        <select id="sourceLang">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+        </select>
+
+        <label for="targetLang">Translate To</label>
+        <select id="targetLang">
+            <option value="hi">Hindi</option>
+            <option value="en">English</option>
+        </select>
+
+        <label for="inputText">Your Input Text</label>
+        <textarea id="inputText" rows="5" placeholder="Enter text to translate..."></textarea>
+
+        <button type="button" onclick="alert('Translation happens in Streamlit Python backend')">
+            Translate
+        </button>
+
+        <label for="outputText">Translation</label>
+        <textarea id="outputText" rows="5" placeholder="Translation output will appear here..." readonly></textarea>
+
+    </form>
+</div>
+
+</body>
+</html>
